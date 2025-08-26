@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-26T22:14:31 IDT" name="Default suite" finished-at="2025-08-26T22:16:19 IDT" duration-ms="107910">
+    <groups>
+    </groups>
+    <test started-at="2025-08-26T22:14:31 IDT" name="Default test" finished-at="2025-08-26T22:16:19 IDT" duration-ms="107910">
+      <class name="appium_testing.mobile_testing">
+        <test-method is-config="true" signature="setup()[pri:0, instance:appium_testing.mobile_testing@c0c2f8d]" started-at="2025-08-26T22:14:31 IDT" name="setup" finished-at="2025-08-26T22:14:31 IDT" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="MyTest()[pri:0, instance:appium_testing.mobile_testing@c0c2f8d]" started-at="2025-08-26T22:14:31 IDT" name="MyTest" finished-at="2025-08-26T22:16:19 IDT" duration-ms="107793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MyTest -->
+        <test-method is-config="true" signature="MyAfterTest()[pri:0, instance:appium_testing.mobile_testing@c0c2f8d]" started-at="2025-08-26T22:16:19 IDT" name="MyAfterTest" finished-at="2025-08-26T22:16:19 IDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MyAfterTest -->
+      </class> <!-- appium_testing.mobile_testing -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
